@@ -1,0 +1,38 @@
+{
+  "format": "dual-knob-profile-v1",
+  "name": "Media & scroll — original working setup",
+  "vid": 20812,
+  "pid": 34896,
+  "firmware": 11,
+  "layer": 1,
+  "bindings": {
+    "2": {
+      "action": "volDown",
+      "steps": 1
+    },
+    "3": {
+      "action": "play",
+      "steps": 1
+    },
+    "4": {
+      "action": "volUp",
+      "steps": 1
+    },
+    "5": {
+      "action": "prev",
+      "steps": 1
+    },
+    "6": {
+      "action": "next",
+      "steps": 1
+    },
+    "7": {
+      "action": "scrollDown",
+      "steps": 2
+    },
+    "8": {
+      "action": "scrollUp",
+      "steps": 2
+    }
+  }
+}

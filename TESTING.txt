@@ -1,0 +1,6 @@
+Validation performed during development
+- Node selftest: action encoding/decoding, media normalisation, unchanged-slot checks, invalid backup/profile rejection.
+- Actual diagnostic capture: all 15 records parsed; only slot 06 required updating to match the original preset at the time of the capture.
+- Chromium UI with simulated HID: connect, read, targeted repair, multi-slot update, automatic backup download, restoration, profile import/export; no JavaScript errors.
+- Local navigation in the test browser was blocked by its environment policy, so the UI was tested with locally injected HTML/scripts and simulated browser storage. Windows launcher and actual USB access were not exercised here.
+- Previous utilities were physically tested by the owner; this consolidated manager and extra shortcut bindings have not yet been physically tested.
